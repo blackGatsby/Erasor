@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1761612077 source:c:\users\emmanuel frimpong\desktop\hair cut\black\main.cpp
+	"toolBox.h"
+	<iostream>
+
+1761611213 c:\users\emmanuel frimpong\desktop\hair cut\black\toolbox.h
+	"agrico.h"
+	<string>
+
+1761611867 source:c:\users\emmanuel frimpong\desktop\hair cut\black\toolbox.cpp
+	"toolBox.h"
+	"agrico.h"
+	<sstream>
+	<iostream>
+
+1761603316 c:\users\emmanuel frimpong\desktop\hair cut\black\agrico.h
+
